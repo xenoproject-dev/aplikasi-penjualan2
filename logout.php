@@ -1,0 +1,13 @@
+<?php
+session_start();
+
+// Kosongkan semua data session
+session_unset();
+
+// Hancurkan session
+session_destroy();
+
+// Kembali ke halaman login
+header('Location: login.php');
+exit;
+?>
